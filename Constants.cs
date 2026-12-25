@@ -7,7 +7,7 @@ public static class Constants
 {
 	public const string Name = "BingusNametags++";
 	public const string Guid = "dev.sirkingbinx.nametags";
-    public const string Version = "1.9.1";
+    public const string Version = "1.9.2";
 
     public const ReleaseChannel Channel = ReleaseChannel.Stable;
 

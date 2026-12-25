@@ -129,7 +129,9 @@ public class PlayerNametag(VRRig player, GameObject nametag)
         float offset = Config.GetNametagOffset(plugin, pNametag);
 
         nametag.GetComponent<TextMeshPro>().fontSize = Config.Current.Scale * PluginScale;
-        nametag.transform.localPosition = new Vector3(0f, Config.Current.Offset + offset, 0f);
+        nametag.transform.parent.localPosition = new Vector3(0f, Config.Current.Offset, 0f);
+        nametag.transform.localPosition = new Vector3(0f, offset, 0f);
+        nametag.transform.localRotation = Quaternion.identity;
 
         if (Config.Current.FirstPersonEnabled && Config.Current.ThirdPersonEnabled)
             nametag.layer = 0;
